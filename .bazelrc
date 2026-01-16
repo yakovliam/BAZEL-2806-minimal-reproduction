@@ -1,0 +1,11 @@
+# **********************************
+# JAVA COMPILATION
+# **********************************
+
+# Compile and Test/Run JDKs
+common --java_language_version=21 # used for compilation (version for compiling java sources)
+common --java_runtime_version=21  # used for execution & testing java binaries
+
+# Tools - the jdk used for running tools that get executed during the build
+common --tool_java_language_version=21
+common --tool_java_runtime_version=21
